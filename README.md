@@ -31,7 +31,7 @@ Building scalable products, exploring algorithmic trading strategies, and design
 
 **Databases, Cloud & Security Infrastructure**  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,firebase,linux,git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,firebase,aws,gcp,linux,git,github,vscode,postman" />
 </p>
 
 ---
